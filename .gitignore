@@ -1,0 +1,24 @@
+# KiCad local & backup files
+*-backups/
+.history/
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+*.bck
+*.lck
+~*.lck
+fp-info-cache
+
+# Auto-generated / temporary files
+*-erc.rpt
+*-drc.rpt
+*_autosave-*
+*.tmp
+*.log
+
+# OS & editor clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
